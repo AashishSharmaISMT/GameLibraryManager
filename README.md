@@ -62,10 +62,10 @@ GameLibraryManager/
 ## Design Diagrams
 
 ### Class Diagram
-![UML class diagram](Docs/Diagrams/class-diagram.png)
+![UML class diagram](C:\CET2007-System Design and Development\GameLibraryManager\Docs\Diagram\UMl diagram.drawio.png)
 
 ### Sequence Diagram
-![Sequence diagram](Docs/Diagrams/sequence-diagram.png)
+![Sequence diagram](C:\CET2007-System Design and Development\GameLibraryManager\Docs\Diagram\Sequence diagram.drawio.png)
 
 ## Learning Outcomes
 
