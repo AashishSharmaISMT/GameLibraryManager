@@ -65,7 +65,7 @@ GameLibraryManager/
 ![UML class diagram](Docs/Diagram/UMl%20diagram.drawio.png)
 
 ### Sequence Diagram
-![Sequence diagram]Docs/Diagram/Sequence%20diagram.drawio.png)
+![Sequence diagram](Docs/Diagram/Sequence%20diagram.drawio.png)
 
 ## Learning Outcomes
 
