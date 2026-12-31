@@ -1,0 +1,18 @@
+﻿using GameLibraryManager.Models;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace GameLibraryManager.Interfaces
+{
+    public interface IPlayerRepository
+    {
+        void Add(Player player);
+        void Update(Player player);
+        Player? FindById(int id);
+        Player? FindByUsername(string name);
+        IReadOnlyList<Player> GetAll();
+        void Load();
+        void Save();
+    }
+}
