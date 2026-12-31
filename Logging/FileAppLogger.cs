@@ -5,7 +5,7 @@ using GameLibraryManager.Interfaces;
 
 namespace GameLibraryManager.Logging
 {
-    public class FileAppLogger
+    public class FileAppLogger : IAppLogger
     {
         private readonly string _logPath;
         public FileAppLogger(string logPath) => _logPath = logPath;
