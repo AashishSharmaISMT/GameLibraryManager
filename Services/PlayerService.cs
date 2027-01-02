@@ -23,6 +23,8 @@ namespace GameLibraryManager.Services
         {
             username = (username ?? "").Trim();
             if (username.Length == 0) throw new ArgumentException("Username is required.");
+            if (!username.Any(char.IsLetter))
+                throw new ArgumentException("Username must contain at least one letter.");
             if (_repository.FindByUsername(username) != null)
                 throw new ArgumentException("That username is already taken.");
 
@@ -48,6 +50,11 @@ namespace GameLibraryManager.Services
             stats.UpdateHighScore(score);
             _repository.Update(player);
             SaveChanges($"Recorded gameplay for player {playerId}, game {gameId}");
+        }
+        public void DeletePlayer(int id)
+        {
+            _repository.Delete(id);
+            SaveChanges($"Deleted player {id}");
         }
 
         public Player? FindById(int id) => _repository.FindById(id);

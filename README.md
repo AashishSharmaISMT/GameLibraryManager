@@ -4,7 +4,8 @@ A C# console application that manages players and their gaming performance. It r
 
 ## Features
 
-- Add players with unique usernames
+- Add players with unique usernames (at least one letter required)
+- Delete a player and their gameplay data, with confirmation
 - Record hours played and high scores for each game
 - Search by ID (binary search) or username
 - Sort players by username (manual insertion sort; a built-in sort is also included)
@@ -26,17 +27,17 @@ A C# console application that manages players and their gaming performance. It r
 
 ```text
 GameLibraryManager/
-├── GameLibraryManager/          Console application
-│   ├── Models/                  Player, Game, PlayerGameStats
-│   ├── Interfaces/              Repository, logger and sorter contracts
-│   ├── Repositories/            JSON persistence
-│   ├── Services/                Player and report logic
-│   ├── Sorting/                 Manual and built-in sorting
-│   ├── Logging/                 TXT logger
-│   ├── UI/                      Console menu
-│   └── Program.cs
-├── GameLibraryManager.Tests/    Unit tests
+├── Models/                      Player, Game, PlayerGameStats
+├── Interfaces/                  Repository, logger and sorter contracts
+├── Repositories/                JSON persistence
+├── Services/                    Player and report logic
+├── Sorting/                     Manual and built-in sorting
+├── Logging/                     TXT logger
+├── UI/                          Console menu
 ├── Docs/                        Design document, diagrams, screenshots
+├── GameLibraryManager.Tests/    Unit tests
+├── Program.cs
+├── GameLibraryManager.csproj
 └── README.md
 ```
 

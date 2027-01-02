@@ -9,6 +9,7 @@ namespace GameLibraryManager.Interfaces
     {
         void Add(Player player);
         void Update(Player player);
+        void Delete(int id);
         Player? FindById(int id);
         Player? FindByUsername(string name);
         IReadOnlyList<Player> GetAll();

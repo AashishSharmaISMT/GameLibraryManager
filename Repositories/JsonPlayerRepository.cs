@@ -26,6 +26,13 @@ namespace GameLibraryManager.Repositories
             _players[index] = player;
         }
 
+        public void Delete(int id)
+        {
+            int index = IndexOf(id);
+            if (index < 0) throw new ArgumentException("Player not found.");
+            _players.RemoveAt(index);
+        }
+
         public Player? FindById(int id)
         {
             int index = IndexOf(id);
