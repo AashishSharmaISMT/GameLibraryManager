@@ -67,6 +67,8 @@ public class ConsoleUI
             case "7":
                 ShowGames();
                 int id = AskInt("Game ID");
+                if (!_games.Any(g => g.Id == id))
+                    throw new ArgumentException("Unknown game ID.");
                 foreach (var p in _reports.TopScores(id, 5))
                     Console.WriteLine($"{p.Username}: {p.GetStats(id)!.HighScore}");
                 break;
